@@ -235,7 +235,26 @@
   <div class="trial-eye">New Clients Only</div>
   <h2 class="trial-h">YOUR FIRST SESSION<br>IS <span class="red">FREE.</span></h2>
   <p class="trial-p">Come see what training with Coach Zara feels like — no cost, no obligation. In-person in Chicago, or online.</p>
-  <a href="mailto:coach.zara@outlook.com?subject=Free%20Trial%20Session" class="btn-red">Claim Your Free Trial</a>
+  <form class="trial-form" name="free-trial" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="free-trial">
+    <input type="hidden" name="subject" value="New free trial request">
+    <p class="tf-hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <label>Name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>Phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+    <label>I'm interested in
+      <select name="interest">
+        <option>Not sure yet</option>
+        <option>1-on-1 Personal Training</option>
+        <option>Semi-Private Training</option>
+        <option>Olympic Weightlifting</option>
+        <option>Online Coaching</option>
+      </select>
+    </label>
+    <label class="tf-wide">What's your goal? (optional)<textarea name="goal" rows="3"></textarea></label>
+    <button type="submit" class="btn-red tf-wide">Claim Your Free Trial</button>
+  </form>
+  <p class="tf-note">Your details are only used to contact you about training. Prefer email? <a href="mailto:coach.zara@outlook.com?subject=Free%20Trial%20Session">coach.zara@outlook.com</a></p>
 </section>
 
 <!-- REFERRAL BANNER -->
