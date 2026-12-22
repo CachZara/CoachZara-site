@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For New Personal Trainers | Workshop & Mentorship | Coach Zara</title>
+<meta name="description" content="Practical training for new personal trainers, in person in Chicago or online. Workshop and 6-week mentorship with an experienced coach. Not a certification.">
+<link rel="canonical" href="https://coachzara.com/new-trainers">
+<meta property="og:title" content="For New Personal Trainers">
+<meta property="og:description" content="Practical workshop and mentorship for new trainers. Not a certification.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://coachzara.com/new-trainers">
+<meta property="og:image" content="https://coachzara.com/coach-zara.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300;1,9..40,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="subpage">
+
+<!-- NAV -->
+<nav id="main-nav" class="solid">
+  <a href="index.html" class="nav-logo"><span class="nav-dot"></span>COACH ZARA</a>
+  <ul class="nav-links">
+    <li><a href="personal-training-chicago.html">Personal Training</a></li>
+    <li><a href="olympic-weightlifting-chicago.html">Olympic Lifting</a></li>
+    <li><a href="online-coaching.html">Online Coaching</a></li>
+    <li><a href="blog.html">Blog</a></li>
+    <li><a href="index.html#pricing">Pricing</a></li>
+    <li><a href="about.html">Meet Coach Zara</a></li>
+    <li><a href="client-stories.html">Client Stories</a></li>
+    <li><a href="new-trainers.html">New Trainers</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+  <a href="index.html#trial" class="nav-cta">Free Trial</a>
+</nav>
+
+<!-- HERO -->
+<section class="page-hero">
+  <div class="page-hero-eyebrow">In Person · Online</div>
+  <h1 class="page-hero-h1">FOR NEW <span class="red">TRAINERS</span></h1>
+  <p class="page-hero-sub">Practical coaching skills for new personal trainers, taught by an experienced coach who has coached in 3 countries.</p>
+  <div class="hero-btns" style="margin-top:32px;">
+    <a href="#apply" class="btn-red">Save Your Spot</a>
+  </div>
+</section>
+
+<section class="content-section">
+  <div style="border-left:4px solid var(--red);background:var(--off);padding:20px 24px;margin-bottom:40px;">
+    <p class="content-p" style="margin:0;"><strong>This is practical training, not a certification.</strong> You won't receive a certificate. Most gyms require an accredited certification to hire you, so plan on earning one separately.</p>
+  </div>
+  <h2 class="content-h2">Learn to coach real people</h2>
+  <p class="content-p">For trainers with little or no experience, whether you're still studying or already certified. We work on what you'll actually do with a client:</p>
+  <ul class="content-list">
+    <li>Client intake and goal setting</li>
+    <li>Movement assessment</li>
+    <li>Coaching cues and technique correction</li>
+    <li>Spotting (in person)</li>
+    <li>Basic programming</li>
+    <li>Finding your first clients</li>
+  </ul>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="seyebrow"><div class="ey-line"></div><span class="ey-txt">Investment</span><div class="ey-line"></div></div>
+  <h2 class="sh2 dark">CHOOSE YOUR FORMAT</h2>
+  <p class="ssub dark">Both are available in person or online</p>
+  <div class="price-grid">
+    <div class="price-card">
+      <div class="price-tag">Workshop</div>
+      <h3 class="price-h"><s style="opacity:.4;margin-right:12px;"><span style="position:absolute;left:-9999px;">Regular price </span>$399</s>$299 PER PERSON</h3>
+      <p class="price-note">Introductory price. Regular price $399.</p>
+      <ul class="content-list">
+        <li>4 hours of hands-on practice</li>
+        <li>Group of up to 10</li>
+        <li>In person in Chicago, or live online</li>
+      </ul>
+    </div>
+    <div class="price-card">
+      <div class="price-tag">Mentorship</div>
+      <h3 class="price-h">$750</h3>
+      <p class="price-note">6 weeks, one-on-one</p>
+      <ul class="content-list">
+        <li>6 one-on-one hours</li>
+        <li>Shadow 2 of my sessions, in person or live online</li>
+        <li>Feedback on the programs you write</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="trial-banner" id="apply">
+  <div class="trial-eye">For New Trainers</div>
+  <h2 class="trial-h">SAVE YOUR <span class="red">SPOT.</span></h2>
+  <p class="trial-p">Tell me a little about you and I'll send the next available dates.</p>
+  <form class="trial-form" name="new-trainer" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="new-trainer">
+    <input type="hidden" name="subject" value="New trainer workshop request">
+    <p class="tf-hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+    <label>Name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    <label>I'm interested in
+      <select name="program"><option>Not sure yet</option><option>Workshop</option><option>Mentorship</option></select>
+    </label>
+    <label>Format
+      <select name="format"><option>Either</option><option>In person</option><option>Online</option></select>
+    </label>
+    <label class="tf-wide">Your experience so far (optional)<textarea name="experience" rows="3"></textarea></label>
+    <button type="submit" class="btn-red tf-wide">Save Your Spot</button>
+  </form>
+  <p class="tf-note">Your details are only used to contact you about this program.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft">
+    <div class="ft-top">
+      <div><div class="ft-logo">COACH <span>ZARA</span></div><div class="ft-sub">Personal Training & Olympic Weightlifting in Chicago · Online Coaching Nationwide</div></div>
+      <div class="ft-links">
+        <div class="ftc"><h5>Navigate</h5><ul><li><a href="personal-training-chicago.html">Personal Training</a></li><li><a href="olympic-weightlifting-chicago.html">Olympic Lifting</a></li><li><a href="online-coaching.html">Online Coaching</a></li>
+    <li><a href="blog.html">Blog</a></li><li><a href="about.html">Meet Coach Zara</a></li><li><a href="client-stories.html">Client Stories</a></li><li><a href="new-trainers.html">New Trainers</a></li><li><a href="index.html#pricing">Pricing</a></li></ul></div>
+        <div class="ftc"><h5>Contact</h5><ul><li><a href="mailto:coach.zara@outlook.com">coach.zara@outlook.com</a></li><li><a href="index.html#trial">Free Trial</a></li></ul></div>
+      </div>
+    </div>
+    <div class="ft-payment"><span>We Accept:</span><div class="pdot"></div><span>Cash</span><div class="pdot"></div><span>Card</span><div class="pdot"></div><span>Venmo</span><div class="pdot"></div><span>Zelle</span><div class="pdot"></div><span>PayPal</span><div class="pdot"></div><span>Apple Pay</span></div>
+    <div class="ft-bot"><p>© 2026 Coach Zara. All Rights Reserved.</p><p>Trust · Grit · Results</p></div>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>document.getElementById('main-nav').classList.toggle('solid',scrollY>10),{passive:true});
+</script>
+</body>
+</html>

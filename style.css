@@ -46,7 +46,7 @@ nav.solid .nav-links a:hover{color:var(--blk);}
 @media(max-width:1300px){.nav-links a{padding:0 9px;letter-spacing:1.5px;}.nav-links a::after{left:9px;right:9px;}}
 @media(max-width:1100px){.nav-links a{padding:0 6px;letter-spacing:1px;font-size:8.5px;}.nav-links a::after{left:6px;right:6px;}.nav-cta{padding:10px 16px;}}
 @media(max-width:1000px){.nav-cta{display:none;}}
-@media(max-width:860px){.nav-links{display:none;}.nav-cta{display:inline-block;}}
+@media(max-width:940px){.nav-links{display:none;}.nav-cta{display:inline-block;}}
 .nav-cta{padding:10px 26px;background:var(--red);color:#fff;font-size:9px;letter-spacing:2.5px;font-weight:700;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:background .25s,transform .2s;}
 .nav-cta:hover{background:#ff2020;transform:translateY(-1px);}
 
